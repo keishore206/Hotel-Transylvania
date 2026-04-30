@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Order Confirmation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ff6a00",
+              "background-light": "#f8f7f5",
+              "background-dark": "#23170f",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 flex justify-center min-h-screen antialiased">
+<div class="relative flex min-h-screen w-full max-w-md flex-col bg-white dark:bg-slate-900 shadow-xl overflow-x-hidden">
+<div class="flex items-center p-4 pb-2 justify-between">
+<a aria-label="Close" class="flex size-12 shrink-0 items-center text-slate-900 dark:text-slate-100" href="#">
+<span class="material-symbols-outlined text-2xl">close</span>
+</a>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Order Confirmation</h2>
+</div>
+<div class="flex flex-col px-4 py-8">
+<div class="flex flex-col items-center gap-6">
+<div class="flex items-center justify-center size-32 rounded-full bg-green-100 dark:bg-green-900/30">
+<span class="material-symbols-outlined text-green-500 dark:text-green-400" style="font-size: 80px;">check_circle</span>
+</div>
+<div class="text-center">
+<p class="text-2xl font-bold leading-tight tracking-[-0.015em]">Order Placed Successfully</p>
+<p class="text-slate-500 dark:text-slate-400 mt-2">Your delicious food is on its way!</p>
+</div>
+</div>
+</div>
+<div class="p-4 mt-auto mb-4">
+<div class="flex items-stretch justify-between gap-4 rounded-xl bg-slate-50 dark:bg-slate-800 p-4 shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex flex-col gap-1 flex-[2_2_0px] justify-center">
+<p class="text-base font-bold leading-tight">Delivery Destination</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-relaxed">
+                        Madagadipet<br/>
+                        Scheduled Window: <span class="font-medium text-slate-900 dark:text-slate-200">12:35 PM - 2:00 PM</span>
+</p>
+</div>
+<div class="w-full bg-slate-200 dark:bg-slate-700 bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex-1" data-alt="Map of delivery destination" data-location="Madagadipet" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC0Jgf5cb80jSDEIfVp1w7rfENoKXjQGPOS6N7o59pa3VqehAs-pQqhfPcyuJufxRuiWeInKvqXfTA2nQ4lWeAGG2AobTLqyKHajCZZtGoOQJAKqOau5U-alvmTmKsxmXId51fHQClyiHQb91H8_R7At3ZUvtkoZtCJO9GKgvt3hmPuIkIuEPpSmucnGPKNKiNJaiZ41yO97DNs53uQZtd7ZreGVRAOq498nU3-wfM5L7FMf3GjzCIm8NwkZsIMSsIhbPKr_pYhALX7');"></div>
+</div>
+</div>
+<div class="flex flex-col gap-3 px-4 pb-8 pt-2">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-5 bg-primary hover:bg-orange-600 text-white text-base font-bold transition-colors">
+<span class="truncate">Track My Order</span>
+</button>
+<a class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal py-3 px-4 text-center hover:text-slate-800 dark:hover:text-slate-200 transition-colors" href="#">
+                Back to Home
+            </a>
+</div>
+</div>
+</body></html>

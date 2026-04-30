@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "616312555793",
+    "project_id": "urban-feast-dacac",
+    "storage_bucket": "urban-feast-dacac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616312555793:android:97d3712afe3a2604de24b0",
+        "android_client_info": {
+          "package_name": "com.urbanfeast.foods"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "616312555793-hct4tgqe01nvdulkcl2vbqfhhjsgqc0p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.urbanfeast.foods",
+            "certificate_hash": "866de031bea1a8e0614ec8b4d2147d12511c6e2a"
+          }
+        },
+        {
+          "client_id": "616312555793-kmhjo6o4on605neciqhojor0l0hoempj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAL14IWrvgKIzMOh30Xl9bEfhuG8uetjvY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "616312555793-kmhjo6o4on605neciqhojor0l0hoempj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Delivery Window Notice</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ff6a00",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23170f",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 flex justify-center min-h-screen">
+<div class="w-full max-w-[400px] bg-white dark:bg-[#312217] shadow-lg flex flex-col relative overflow-hidden h-screen">
+<!-- Header -->
+<div class="flex items-center p-4 pb-2 justify-between z-10 bg-white dark:bg-[#312217]">
+<a class="flex size-12 shrink-0 items-center justify-center text-slate-900 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors" href="#">
+<span class="material-symbols-outlined">arrow_back</span>
+</a>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Notice</h2>
+</div>
+<!-- Content -->
+<div class="flex flex-col px-4 py-8 flex-1 justify-center items-center">
+<div class="flex flex-col items-center gap-8 w-full">
+<!-- Illustration Placeholder -->
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-2xl w-full max-w-[280px] shadow-sm bg-orange-50 dark:bg-orange-900/20 flex items-center justify-center" data-alt="Closed storefront illustration with clock">
+<span class="material-symbols-outlined text-[100px] text-primary/80">storefront</span>
+<div class="absolute bg-white dark:bg-slate-800 rounded-full p-2 shadow-md translate-x-12 translate-y-12">
+<span class="material-symbols-outlined text-[40px] text-red-500">schedule</span>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4 text-center">
+<h1 class="text-2xl font-bold leading-tight tracking-[-0.015em]">Window Closed</h1>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-relaxed max-w-[320px]">
+                        Today's order window is closed. Your order will be delivered tomorrow between <strong class="text-slate-900 dark:text-slate-200">12:35 PM – 2:00 PM</strong>.
+                    </p>
+</div>
+<button class="w-full max-w-[320px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors shadow-md shadow-primary/20 flex gap-2">
+<span class="material-symbols-outlined">event</span>
+<span class="truncate">Pre-order for Tomorrow</span>
+</button>
+<button class="w-full max-w-[320px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 bg-transparent text-slate-600 dark:text-slate-400 text-sm font-medium leading-normal hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="truncate">Return to Home</span>
+</button>
+</div>
+</div>
+<!-- Bottom Nav Bar -->
+<div class="flex gap-2 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-[#312217] px-4 pb-6 pt-3 mt-auto">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-slate-400 dark:text-slate-500 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">home</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Orders</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<div class="flex h-8 items-center justify-center relative">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_cart</span>
+<span class="absolute top-0 right-0 bg-red-500 text-white text-[10px] font-bold rounded-full size-4 flex items-center justify-center translate-x-1 -translate-y-1 border-2 border-white dark:border-[#312217]">2</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Cart</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">person</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Profile</p>
+</a>
+</div>
+</div>
+</body></html>

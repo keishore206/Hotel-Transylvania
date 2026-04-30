@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Login and Signup</title>
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <!-- Material Symbols -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <!-- Theme Configuration -->
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ff6a00",
+            "background-light": "#f8f7f5",
+            "background-dark": "#23170f",
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "sans-serif"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+  <style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+
+<body
+  class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased selection:bg-primary/20">
+  <div
+    class="relative flex h-auto min-h-screen w-full max-w-md mx-auto flex-col bg-background-light dark:bg-background-dark overflow-x-hidden shadow-2xl dark:shadow-none">
+    <!-- Header Image Area -->
+    <div class="px-6 pt-6 pb-2">
+      <div
+        class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden rounded-2xl min-h-[220px] bg-slate-100 dark:bg-slate-800"
+        data-alt="Delivery person on a scooter with food"
+        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAYPoJIJnhk8xvKPWz3428LQjo0-3y7F4qgyl7Ha3KKlDDuu2k5NSKdQrp5WGnC8IVF0F-YMxzgIPSjE9r0XumR6yuizympo7YwOkcHIsqMqWDtNxni857oKqdWzjz2iWXuRfyx8C0H8LvDlGC1G1ahKhP_OGAviZRWPzvcXRtshQP7vSdPuE5nddUj5h9fgUITRGoe7jT9qa-hlG68RUyLR7ydXqdUavMskHYICWi-8ni5lxZ0MHmCkZwjZy2YEIO5rzM4RlCXK0hn");'>
+        <!-- Overlay gradient for better text readability if there was text inside -->
+        <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-2xl"></div>
+      </div>
+    </div>
+    <!-- Title & Subtitle -->
+    <div class="px-6 py-4">
+      <h1 class="text-3xl font-bold tracking-tight text-center mb-1">Welcome Back!</h1>
+      <p class="text-slate-500 dark:text-slate-400 text-sm text-center font-medium">Delivering Providence Mall favorites
+        to Madagadipet.</p>
+    </div>
+    <!-- Form Fields -->
+    <form class="flex flex-col gap-4 px-6 py-2">
+      <!-- Email Input -->
+      <label class="flex flex-col gap-1.5">
+        <span class="text-sm font-semibold text-slate-700 dark:text-slate-300 ml-1">Email</span>
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined absolute left-4 text-slate-400">mail</span>
+          <input
+            class="form-input w-full rounded-xl border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/50 text-slate-900 dark:text-slate-100 focus:border-primary focus:ring-1 focus:ring-primary h-[52px] pl-12 pr-4 placeholder:text-slate-400 transition-all shadow-sm"
+            placeholder="Enter your email" type="email" />
+        </div>
+      </label>
+      <!-- Password Input -->
+      <label class="flex flex-col gap-1.5">
+        <span class="text-sm font-semibold text-slate-700 dark:text-slate-300 ml-1">Password</span>
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined absolute left-4 text-slate-400">lock</span>
+          <input
+            class="form-input w-full rounded-xl border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/50 text-slate-900 dark:text-slate-100 focus:border-primary focus:ring-1 focus:ring-primary h-[52px] pl-12 pr-4 placeholder:text-slate-400 transition-all shadow-sm"
+            placeholder="Enter your password" type="password" />
+        </div>
+      </label>
+      <!-- Forgot Password -->
+      <div class="flex justify-end mt-[-4px]">
+        <button class="text-sm font-bold text-primary hover:text-primary/80 transition-colors" type="button">
+          Forgot Password?
+        </button>
+      </div>
+      <!-- Primary Actions -->
+      <div class="flex flex-col gap-3 mt-4">
+        <button
+          class="w-full h-[52px] rounded-xl bg-primary text-white text-[15px] font-bold shadow-md shadow-primary/20 hover:bg-primary/90 hover:-translate-y-0.5 transition-all active:translate-y-0 flex items-center justify-center tracking-wide"
+          type="button">
+          Login
+        </button>
+        <button
+          class="w-full h-[52px] rounded-xl border-2 border-primary bg-transparent text-primary text-[15px] font-bold hover:bg-primary/5 transition-colors flex items-center justify-center tracking-wide"
+          type="button">
+          Sign Up
+        </button>
+      </div>
+    </form>
+    <!-- Divider -->
+    <div class="flex items-center gap-4 px-6 py-6 mt-auto">
+      <div class="h-px bg-slate-200 dark:bg-slate-800 flex-1"></div>
+      <span class="text-slate-400 dark:text-slate-500 text-xs font-semibold uppercase tracking-wider">Or continue
+        with</span>
+      <div class="h-px bg-slate-200 dark:bg-slate-800 flex-1"></div>
+    </div>
+    <!-- Social Login -->
+    <div class="px-6 pb-10">
+      <button
+        class="w-full h-[52px] rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-[15px] font-bold hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors flex items-center justify-center gap-3 shadow-sm"
+        type="button">
+        <img alt="Google Logo" class="w-5 h-5" data-alt="Google brand logo"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjzC2JyZDZ_RaWf0qp11K0lcvB6b6kYNMoqtZAQ9hiPZ4cTIOB" />
+        Google
+      </button>
+    </div>
+  </div>
+</body>
+
+</html>

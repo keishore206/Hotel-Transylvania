@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Madagadipet Express - Splash Screen</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ff6a00",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23170f",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display min-h-screen flex items-center justify-center antialiased selection:bg-primary/30">
+<!-- Splash Content -->
+<div class="flex flex-col items-center justify-center p-6 w-full max-w-sm mx-auto">
+<!-- Logo -->
+<div class="bg-primary rounded-full aspect-square w-36 h-36 flex items-center justify-center shadow-lg shadow-primary/20 mb-8 transform transition-transform duration-500 hover:scale-105" data-alt="Orange circular logo with delivery scooter icon">
+<span aria-hidden="true" class="material-symbols-outlined text-white text-[80px] leading-none">
+                delivery_dining
+            </span>
+</div>
+<!-- App Name & Tagline -->
+<div class="flex flex-col items-center gap-3 text-center">
+<h1 class="text-slate-900 dark:text-slate-100 text-3xl font-bold tracking-tight">
+                Madagadipet Express
+            </h1>
+<p class="text-slate-600 dark:text-slate-400 text-base font-medium max-w-[280px] leading-relaxed">
+                Providence Mall Food Delivered to Madagadipet
+            </p>
+</div>
+</div>
+</body></html>

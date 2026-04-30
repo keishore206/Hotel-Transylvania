@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Restaurant Menu Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ff6a00",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23170f",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen pb-24">
+<div class="relative flex h-auto w-full flex-col group/design-root overflow-x-hidden">
+<!-- Sticky Header -->
+<div class="sticky top-0 z-50 flex items-center bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md p-4 justify-between border-b border-slate-200 dark:border-slate-800">
+<button class="flex size-12 shrink-0 items-center justify-center text-slate-900 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="flex flex-col items-center flex-1">
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">KFC</h2>
+<p class="text-sm text-slate-500 dark:text-slate-400">4.5 ★ · 30-45 min</p>
+</div>
+<div class="flex w-12 items-center justify-end">
+<button class="flex size-12 shrink-0 items-center justify-center text-slate-900 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</div>
+<!-- Banner Image -->
+<div class="@container">
+<div class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden min-h-64 sm:min-h-80 shadow-inner" data-alt="Bucket of crispy fried chicken" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDvu08g5hKV7A8Ro5Q1ddxYKXH57531SXqat32lDgPGamwAwcFbANhlLNZoTX5sQr3Iun46x1sG66pY-98O-OVFlo7rcJm9Oe-U4R2vK7KbHqqj2vRjeL32tV848HXmVpQPX3CogYXgfDDHUYkfEdHx3jrlhCSDigz0pVBtTdGxPIACtWVVGNAkMu2EMHRK-I9wNRXtQZBIlQtJvY0Axsic5M9RFQtlCC1CbmiYCVr_HCgg0ZGem1osBfCCGdLkk8Pta8cljAfDbJBt");'></div>
+</div>
+<!-- Restaurant Info -->
+<div class="flex p-4 @container bg-background-light dark:bg-background-dark">
+<div class="flex w-full flex-col gap-4 items-start">
+<div class="flex gap-4 flex-col sm:flex-row sm:items-center items-start w-full">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-xl min-h-24 w-24 sm:min-h-32 sm:w-32 shadow-md border border-slate-100 dark:border-slate-800" data-alt="KFC Restaurant Logo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDjLm9PbRkt6dg3_ui7Wr5etF8JJWnG2GsjLONpoRUNKrs-jrqdbOSTudawXJsWCgZWOmei_1h2vaqmAD6PX0fvFUj59_ire8a0P0erooZNuLdAqE6jgeAorXeIba5blw_wqI6HcCdbjJ-OXvEvP7f1MSYPvYBlszGWP5u6uU0y8_5Xbwo7Bn9fQYvuqoEBK_Gnec_nc3TLacOeklQdbpXAyr3k2oSkcWDkVxID3oZdaO4Y39fLyq5hAYip79h6oMI6OsqJVhhvxuQS");'></div>
+<div class="flex flex-col">
+<p class="text-2xl font-bold leading-tight tracking-[-0.015em] mb-1">KFC</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium mb-1">American · Fast Food · Chicken</p>
+<div class="flex items-center gap-2 text-sm text-slate-600 dark:text-slate-300">
+<span class="flex items-center text-primary font-semibold"><span class="material-symbols-outlined text-[16px] mr-1">star</span>4.5</span>
+<span>(2.1k reviews)</span>
+<span>·</span>
+<span class="flex items-center"><span class="material-symbols-outlined text-[16px] mr-1">schedule</span>30-45 min</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Menu Categories Navigation -->
+<div class="sticky top-[73px] z-40 bg-background-light dark:bg-background-dark border-b border-slate-200 dark:border-slate-800 shadow-sm overflow-x-auto hide-scrollbar">
+<div class="flex px-4 gap-6 whitespace-nowrap min-w-max">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-primary text-primary pb-3 pt-4 transition-colors" href="#recommended">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Recommended</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 pb-3 pt-4 transition-colors" href="#burgers">
+<p class="text-sm font-semibold leading-normal tracking-[0.015em]">Burgers</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 pb-3 pt-4 transition-colors" href="#chicken">
+<p class="text-sm font-semibold leading-normal tracking-[0.015em]">Fried Chicken</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 pb-3 pt-4 transition-colors" href="#sides">
+<p class="text-sm font-semibold leading-normal tracking-[0.015em]">Sides</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 pb-3 pt-4 transition-colors" href="#beverages">
+<p class="text-sm font-semibold leading-normal tracking-[0.015em]">Beverages</p>
+</a>
+</div>
+</div>
+<!-- Menu Section: Recommended -->
+<div class="px-4 pt-6 pb-2 scroll-mt-24" id="recommended">
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em] mb-4">Recommended</h2>
+<div class="flex flex-col gap-4">
+<!-- Menu Item 1 -->
+<div class="flex gap-4 items-start p-4 bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="flex-1 flex flex-col justify-between h-full">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<h3 class="text-base font-bold text-slate-900 dark:text-white">Zinger Burger</h3>
+<span class="material-symbols-outlined text-green-600 text-[16px]" title="Veg">eco</span>
+</div>
+<p class="text-lg font-semibold text-slate-800 dark:text-slate-200 mb-2">₹199</p>
+<p class="text-sm text-slate-500 dark:text-slate-400 line-clamp-2">Signature chicken burger made with a crunchy chicken fillet, veggies &amp; a delicious mayo sauce.</p>
+</div>
+</div>
+<div class="relative w-28 h-28 shrink-0">
+<div class="w-full h-full rounded-lg bg-cover bg-center" data-alt="Zinger Chicken Burger" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAVD9BFKW0loMXm1lGIatXhbS7nZdxwCtQS4geVXV8fs8HBh5-VgNmK7cg5be1rs2b-ScnEy68OB3j_k2rEHT0m7JrzZ1MQqjSl7BsqbruJiW78kxk_XAtLPouiAbLNkgRx7HH_R1vVdJb6-bdlUmLNHME_WnDsdkIm3J2B-MQcrbVC84Y8BCMvIUIc4eJWKKegez87K0MFQLPOb26U0t6wcpjYoHL0eanDLIyE9n-X_jcc-kz-88UnDWMw7FK2WBRUbUgKoWx2X9kc');"></div>
+<button class="absolute -bottom-3 left-1/2 -translate-x-1/2 bg-primary text-white text-sm font-bold px-4 py-1.5 rounded-full shadow-md hover:bg-primary/90 transition-colors uppercase whitespace-nowrap flex items-center gap-1">
+                        Add <span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+<!-- Menu Item 2 -->
+<div class="flex gap-4 items-start p-4 bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="flex-1 flex flex-col justify-between h-full">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<h3 class="text-base font-bold text-slate-900 dark:text-white">Hot &amp; Crispy Chicken (4 pcs)</h3>
+<span class="material-symbols-outlined text-red-600 text-[16px]" title="Non-Veg">fiber_manual_record</span>
+</div>
+<p class="text-lg font-semibold text-slate-800 dark:text-slate-200 mb-2">₹429</p>
+<p class="text-sm text-slate-500 dark:text-slate-400 line-clamp-2">Treat your taste buds with spicy, crunchy, juicy chicken that is authentically KFC.</p>
+</div>
+</div>
+<div class="relative w-28 h-28 shrink-0">
+<div class="w-full h-full rounded-lg bg-cover bg-center" data-alt="Fried Chicken Pieces" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBbC7KZshxAnF2_1nAkSk0Tix7Uw7Et3yNjwmV8ySn3eviyeWJVH3U00971hUQ8G_YJ9AGg1wRH2qmuJJcgtu46na_Y_LPDu0FylxFrl5R1OxF_LYgAWKbeyhvnPDLvRqlXCWg2f3MgOpd5qPoHAVliZt42KFiOA4B5skXABvmBoOdXuw-uJOEmjRGQENVxU1cOY-HC3_RIx0YoE8dSOh4n1S_1J0DCTOtBuHJ5Zz1Nhp3ZE7eiLR4aGNeJjwVJ6P2nwGsJpvDr29UF');"></div>
+<button class="absolute -bottom-3 left-1/2 -translate-x-1/2 bg-white text-primary border border-primary text-sm font-bold px-4 py-1.5 rounded-full shadow-sm hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors uppercase whitespace-nowrap flex items-center gap-1">
+                        Add <span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+<!-- Menu Item 3 -->
+<div class="flex gap-4 items-start p-4 bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="flex-1 flex flex-col justify-between h-full">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<h3 class="text-base font-bold text-slate-900 dark:text-white">Medium Fries</h3>
+<span class="material-symbols-outlined text-green-600 text-[16px]" title="Veg">eco</span>
+</div>
+<p class="text-lg font-semibold text-slate-800 dark:text-slate-200 mb-2">₹119</p>
+<p class="text-sm text-slate-500 dark:text-slate-400 line-clamp-2">Crispy french fries, perfect as a side for your meal.</p>
+</div>
+</div>
+<div class="relative w-28 h-28 shrink-0">
+<div class="w-full h-full rounded-lg bg-cover bg-center" data-alt="French Fries" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDYJgryP_Uguk4nbiu_xtGAy5Sz1rbtmwbX96FtRZxL4p40fvnwx694fSa9GiZChwT4uFBAhaBT4UuI9FXUnT4g4C_NkJHlwz5wEEpOWit6yMiit6-tHbYm86DiQO1EzjXmleBPkM4zCIlP9tp8UsJnkjxumvQR739u9ws4dP2cbwYbURKlimQpclPqWgL-q0PnRwM3pH3obT-dTVIRQ4dugHwQobkDI-RJXByg_USD6lw3CO0FzruSehgpLNU_k9t6MJmsRDqEeqZ-');"></div>
+<button class="absolute -bottom-3 left-1/2 -translate-x-1/2 bg-primary text-white text-sm font-bold px-4 py-1.5 rounded-full shadow-md hover:bg-primary/90 transition-colors uppercase whitespace-nowrap flex items-center gap-1">
+                        Add <span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Cart Bar (Sticky) -->
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 z-50">
+<div class="flex items-center justify-between bg-primary text-white rounded-xl p-4 shadow-lg cursor-pointer hover:bg-primary/90 transition-colors">
+<div class="flex flex-col">
+<span class="text-sm font-medium text-white/80">1 item | ₹199</span>
+<span class="font-bold text-lg">View Cart</span>
+</div>
+<span class="material-symbols-outlined">shopping_cart</span>
+</div>
+</div>
+<style>
+    /* Hide scrollbar for category navigation */
+    .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+    .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+</style>
+</body></html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Track Your Order</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ff6a00",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23170f",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex h-auto min-h-screen w-full max-w-md mx-auto flex-col bg-background-light dark:bg-background-dark shadow-xl overflow-x-hidden">
+<!-- TopAppBar -->
+<div class="flex items-center p-4 pb-2 justify-between sticky top-0 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md z-10">
+<button aria-label="Go back" class="flex size-12 shrink-0 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12 text-slate-900 dark:text-slate-100">Track Your Order</h2>
+</div>
+<!-- Map Section -->
+<div class="flex px-4 py-3">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl object-cover shadow-sm relative overflow-hidden" data-alt="Map showing route to Madagadipet" data-location="Puducherry" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCxyrGNyLnJZ66FAKlyHSRsJBpkMEtklSJQu2Ft-soljyfeCwzrkkl3mi-huHiyRznU4t8JazoB3jljqdvJ0xXDWbBxefzReE-VvEiOhlFLS77TV7yttUccuHMQgOeeUw6D-iHg6nTssq5VGYGcgX-GED7jtnmjLsPOwSK7VfiFSdyc29zaIUH2UYGOSMnBV7zVPck2T_xWJCy8vV9oEambQGmU2-mJC8-tc2lHZNlvE1oieiVDCFfenJjzdCrIZC3M38h2G0jCugPx");'>
+<div class="absolute inset-0 bg-gradient-to-t from-background-light/80 to-transparent dark:from-background-dark/80"></div>
+<!-- Delivery Time Badge -->
+<div class="absolute top-4 right-4 bg-white dark:bg-slate-800 px-3 py-1.5 rounded-full shadow-md flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">schedule</span>
+<span class="text-sm font-bold text-slate-900 dark:text-slate-100">25 min</span>
+</div>
+</div>
+</div>
+<!-- Order Info Card -->
+<div class="px-4 py-2">
+<div class="bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-700 flex justify-between items-center">
+<div class="flex flex-col">
+<span class="text-xs text-slate-500 dark:text-slate-400 uppercase tracking-wider font-semibold">Order #1284</span>
+<span class="text-sm font-bold text-slate-900 dark:text-slate-100 mt-1">Providence Mall</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="h-10 w-10 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">moped</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Tracking Stepper -->
+<div class="flex-1 mt-4">
+<h3 class="px-6 py-2 text-sm font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Order Status</h3>
+<div class="grid grid-cols-[40px_1fr] gap-x-3 px-6 pb-8">
+<!-- Step 1: Placed (Done) -->
+<div class="flex flex-col items-center gap-1 pt-3">
+<div class="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-white shadow-sm ring-4 ring-primary/20">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<div class="w-[2px] bg-primary h-8 grow my-1 rounded-full"></div>
+</div>
+<div class="flex flex-1 flex-col py-3">
+<p class="text-base font-bold text-slate-900 dark:text-slate-100">Order Placed</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">10:00 AM</p>
+</div>
+<!-- Step 2: Preparing (Current) -->
+<div class="flex flex-col items-center gap-1">
+<div class="w-[2px] bg-primary h-8 my-1 rounded-full"></div>
+<div class="flex h-8 w-8 items-center justify-center rounded-full border-2 border-primary bg-white dark:bg-slate-800 text-primary shadow-sm ring-4 ring-primary/10">
+<span class="material-symbols-outlined text-[18px] animate-pulse">skillet</span>
+</div>
+<div class="w-[2px] bg-slate-200 dark:bg-slate-700 h-8 grow my-1 rounded-full"></div>
+</div>
+<div class="flex flex-1 flex-col py-3">
+<p class="text-base font-bold text-primary">Preparing</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">10:15 AM</p>
+</div>
+<!-- Step 3: Picked Up (Pending) -->
+<div class="flex flex-col items-center gap-1">
+<div class="w-[2px] bg-slate-200 dark:bg-slate-700 h-8 my-1 rounded-full"></div>
+<div class="flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+</div>
+<div class="w-[2px] bg-slate-200 dark:bg-slate-700 h-8 grow my-1 rounded-full"></div>
+</div>
+<div class="flex flex-1 flex-col py-3">
+<p class="text-base font-medium text-slate-500 dark:text-slate-400">Picked Up</p>
+<p class="text-sm text-slate-400 dark:text-slate-500">Pending</p>
+</div>
+<!-- Step 4: On the Way (Pending) -->
+<div class="flex flex-col items-center gap-1">
+<div class="w-[2px] bg-slate-200 dark:bg-slate-700 h-8 my-1 rounded-full"></div>
+<div class="flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500">
+<span class="material-symbols-outlined text-[18px]">two_wheeler</span>
+</div>
+<div class="w-[2px] bg-slate-200 dark:bg-slate-700 h-8 grow my-1 rounded-full"></div>
+</div>
+<div class="flex flex-1 flex-col py-3">
+<p class="text-base font-medium text-slate-500 dark:text-slate-400">On the Way</p>
+<p class="text-sm text-slate-400 dark:text-slate-500">Pending</p>
+</div>
+<!-- Step 5: Delivered (Pending) -->
+<div class="flex flex-col items-center gap-1 pb-3">
+<div class="w-[2px] bg-slate-200 dark:bg-slate-700 h-8 my-1 rounded-full"></div>
+<div class="flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500">
+<span class="material-symbols-outlined text-[18px]">home</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col py-3">
+<p class="text-base font-medium text-slate-500 dark:text-slate-400">Delivered</p>
+<p class="text-sm text-slate-400 dark:text-slate-500">Pending</p>
+</div>
+</div>
+</div>
+<!-- Bottom Action -->
+<div class="px-4 pb-6 pt-2 bg-background-light dark:bg-background-dark sticky bottom-0">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-3.5 px-4 rounded-xl shadow-md shadow-primary/30 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">support_agent</span>
+                Contact Support
+            </button>
+</div>
+</div>
+</body></html>

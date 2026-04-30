@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>User Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ff6a00",
+              "background-light": "#f8f7f5",
+              "background-dark": "#23170f",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen font-display">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden max-w-md mx-auto shadow-xl bg-white dark:bg-slate-900">
+<!-- Header -->
+<div class="flex items-center p-4 pb-2 justify-between border-b border-slate-100 dark:border-slate-800">
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Profile</h2>
+</div>
+<!-- Profile Info -->
+<div class="flex p-6 @container">
+<div class="flex w-full flex-col gap-4 items-center">
+<div class="flex gap-4 flex-col items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-24 w-24 border-4 border-primary/20" data-alt="User profile avatar placeholder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAmoWERUwiXe7jkcmYTxvFD8-YoPl5tMIMQfwUUPsu31jE8u3mtkL6pZEbPUKlGRCVe4rMD7fyzZHZ2BTxK_riMrxHdhQsNN94ARj77idl3uzyQhTMg2OjX64SdJbWIsllyFpiXRrectU9RS9T_GyvMQMLSJpJUlu23374OVI0usbg0qA_sKTFllpuVViW_e3dK0Y2LwV7tNLhhn0wVZb6dapqQ-ASZytxlW5j9VfjJhbK9ySOOkX6uQQmoz5h0qFVB8QPSKb9ijx39");'></div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-xl font-bold leading-tight tracking-[-0.015em] text-center">John Doe</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal text-center mt-1">john.doe@example.com</p>
+<p class="text-xs font-medium bg-primary/10 text-primary px-3 py-1 rounded-full mt-2">Foodie Member</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Menu List -->
+<div class="flex-1 overflow-y-auto pb-24">
+<!-- Edit Profile -->
+<a class="flex items-center gap-4 px-4 min-h-16 justify-between hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer group" href="#">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">person</span>
+</div>
+<p class="text-base font-medium leading-normal flex-1 truncate">Edit Profile</p>
+</div>
+<div class="shrink-0 text-slate-400">
+<span class="material-symbols-outlined text-[24px]">chevron_right</span>
+</div>
+</a>
+<!-- Saved Addresses -->
+<a class="flex items-center gap-4 px-4 min-h-16 justify-between hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer group" href="#">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">location_on</span>
+</div>
+<p class="text-base font-medium leading-normal flex-1 truncate">Saved Addresses</p>
+</div>
+<div class="shrink-0 text-slate-400">
+<span class="material-symbols-outlined text-[24px]">chevron_right</span>
+</div>
+</a>
+<!-- My Orders -->
+<a class="flex items-center gap-4 px-4 min-h-16 justify-between hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer group border-t border-slate-100 dark:border-slate-800 mt-2 pt-2" href="#">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">receipt_long</span>
+</div>
+<p class="text-base font-medium leading-normal flex-1 truncate">My Orders</p>
+</div>
+<div class="shrink-0 text-slate-400">
+<span class="material-symbols-outlined text-[24px]">chevron_right</span>
+</div>
+</a>
+<!-- Help & Support -->
+<a class="flex items-center gap-4 px-4 min-h-16 justify-between hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer group border-t border-slate-100 dark:border-slate-800 mt-2 pt-2" href="#">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">help</span>
+</div>
+<p class="text-base font-medium leading-normal flex-1 truncate">Help &amp; Support</p>
+</div>
+<div class="shrink-0 text-slate-400">
+<span class="material-symbols-outlined text-[24px]">chevron_right</span>
+</div>
+</a>
+<!-- Logout -->
+<a class="flex items-center gap-4 px-4 min-h-16 justify-between hover:bg-red-50 dark:hover:bg-red-900/20 transition-colors cursor-pointer group mt-4" href="#">
+<div class="flex items-center gap-4">
+<div class="text-red-500 flex items-center justify-center rounded-lg bg-red-50 dark:bg-red-500/10 shrink-0 size-10 group-hover:bg-red-500 group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+</div>
+<p class="text-red-500 text-base font-medium leading-normal flex-1 truncate">Logout</p>
+</div>
+</a>
+</div>
+<!-- Bottom Navigation -->
+<div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto flex gap-2 border-t border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 pb-6 pt-3 z-50">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">home</span>
+</div>
+<p class="text-[10px] font-semibold leading-normal tracking-wide uppercase">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">search</span>
+</div>
+<p class="text-[10px] font-semibold leading-normal tracking-wide uppercase">Search</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">receipt</span>
+</div>
+<p class="text-[10px] font-semibold leading-normal tracking-wide uppercase">Orders</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-[24px] font-variation-settings-'FILL'1">person</span>
+</div>
+<p class="text-[10px] font-semibold leading-normal tracking-wide uppercase">Profile</p>
+</a>
+</div>
+</div>
+</body></html>

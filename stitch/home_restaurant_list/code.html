@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Home - Restaurant List</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ff6a00",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23170f",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display min-h-screen flex flex-col justify-between">
+<!-- Header Section -->
+<header class="bg-white dark:bg-slate-900 sticky top-0 z-50 shadow-sm rounded-b-xl pb-2">
+<div class="flex items-center p-4 justify-between">
+<div class="text-primary flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-2xl">location_on</span>
+</div>
+<div class="flex-1">
+<p class="text-xs text-slate-500 dark:text-slate-400 font-medium">Delivering to</p>
+<h2 class="text-lg font-bold leading-tight tracking-tight flex items-center gap-1">
+                    Madagadipet
+                    <span class="material-symbols-outlined text-sm">keyboard_arrow_down</span>
+</h2>
+</div>
+<div class="flex w-12 items-center justify-end">
+<button class="flex items-center justify-center rounded-full bg-primary/10 text-primary h-10 w-10">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+<!-- Search Bar -->
+<div class="px-4 pb-2">
+<label class="flex flex-col h-12 w-full shadow-sm rounded-xl">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full bg-slate-100 dark:bg-slate-800 border border-transparent focus-within:border-primary transition-colors">
+<div class="text-slate-500 flex items-center justify-center pl-4 rounded-l-xl">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-0 border-none bg-transparent h-full placeholder:text-slate-400 px-4 rounded-l-none pl-2 text-base font-medium" placeholder="Search restaurants or food..." value=""/>
+<div class="text-primary flex items-center justify-center pr-4 rounded-r-xl cursor-pointer">
+<span class="material-symbols-outlined">tune</span>
+</div>
+</div>
+</label>
+</div>
+</header>
+<!-- Main Content: Restaurant List -->
+<main class="flex-1 overflow-y-auto px-4 py-6 space-y-5 pb-24">
+<!-- Filters/Tags -->
+<div class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide -mx-4 px-4">
+<button class="whitespace-nowrap rounded-full bg-primary text-white px-4 py-2 text-sm font-bold shadow-sm">All</button>
+<button class="whitespace-nowrap rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 py-2 text-sm font-medium shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">star</span> Rating 4.0+
+             </button>
+<button class="whitespace-nowrap rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 py-2 text-sm font-medium shadow-sm">Offers</button>
+<button class="whitespace-nowrap rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 py-2 text-sm font-medium shadow-sm">Fast Delivery</button>
+</div>
+<!-- Restaurant Card 1 -->
+<div class="bg-white dark:bg-slate-900 rounded-2xl shadow-md overflow-hidden flex flex-col group cursor-pointer transition-transform hover:scale-[1.01]">
+<div class="relative h-40 w-full bg-slate-200 dark:bg-slate-800">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Delicious pepperoni pizza top view" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC0yUczSX6ekNrCkfsNX_C3fJDdgXvZZ_Af0P-21i8kZPbWJ9xj4t_OMCwyFrLAjNGHyD4A7F-n5NcprdUTHSN2ccXBDBuXjWAUE149VTpEn8sbS_SOBebJN_4WLWJtbLYDRKrcxaiIADJM6Nvw23W6prvDvakutkNRLSpK87bOVkBt4z5NNLax0BzutxVk9RpNtRU2Y7daa9Y1Mwtl887HylRq0rfVcNrXWUwlPmSkSng1H2VUhGWB2--gp0Wu3a3dtAokw7DBemKZ');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<!-- Banner -->
+<div class="absolute bottom-3 left-3 bg-primary text-white text-xs font-bold px-3 py-1.5 rounded-lg flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">schedule</span> Delivery: 12:35 PM – 2:00 PM
+                </div>
+<!-- Favorite -->
+<div class="absolute top-3 right-3 bg-white/90 dark:bg-black/50 p-1.5 rounded-full backdrop-blur-sm text-slate-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<h3 class="text-xl font-bold">Pizza Hut</h3>
+<div class="flex items-center gap-1 bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 px-2 py-0.5 rounded-md text-sm font-bold">
+<span>4.2</span>
+<span class="material-symbols-outlined text-[14px] fill-current">star</span>
+</div>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Pizzas, Italian, Fast Food • ₹₹</p>
+<div class="flex items-center gap-4 mt-2 text-xs text-slate-500 dark:text-slate-400">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">location_on</span> 3.2 km
+                     </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">local_shipping</span> ₹40
+                     </div>
+</div>
+</div>
+</div>
+<!-- Restaurant Card 2 -->
+<div class="bg-white dark:bg-slate-900 rounded-2xl shadow-md overflow-hidden flex flex-col group cursor-pointer transition-transform hover:scale-[1.01]">
+<div class="relative h-40 w-full bg-slate-200 dark:bg-slate-800">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Classic juicy beef burger" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDGshM_FGncWsOlkSDTCld5uQCjjJeMRKX36McpCw_1Zu0Q97fzZwKvji7GINRYqUoS-NuySZ7HGKjy0Gm5OIvw9lbkfHqmdDc2dE_Lz1e8qtxxQbA_EPoNVcSQfJAp0RSbEQG2icQA8C4G89IuFd-VRB656--UV9uslSd_lvkd3wH34w_IJo1a_uqamsbnFyIWOM3zxIsA6bp-HyvmYI3qps2zgVwLor4lpsmLyLbpZjijyo1n-ktC-Erm6j8O_7A0oWfs5Sgle5V8');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<!-- Banner -->
+<div class="absolute bottom-3 left-3 bg-primary text-white text-xs font-bold px-3 py-1.5 rounded-lg flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">schedule</span> Delivery: 12:45 PM – 2:15 PM
+                </div>
+<!-- Favorite -->
+<div class="absolute top-3 right-3 bg-white/90 dark:bg-black/50 p-1.5 rounded-full backdrop-blur-sm text-slate-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+<!-- Offer Tag -->
+<div class="absolute top-3 left-3 bg-blue-500 text-white text-[10px] uppercase font-bold px-2 py-1 rounded">
+                    50% OFF
+                </div>
+</div>
+<div class="p-4 flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<h3 class="text-xl font-bold">Burger King</h3>
+<div class="flex items-center gap-1 bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 px-2 py-0.5 rounded-md text-sm font-bold">
+<span>4.0</span>
+<span class="material-symbols-outlined text-[14px] fill-current">star</span>
+</div>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Burgers, Fast Food, Beverages • ₹₹</p>
+<div class="flex items-center gap-4 mt-2 text-xs text-slate-500 dark:text-slate-400">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">location_on</span> 4.5 km
+                     </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">local_shipping</span> ₹50
+                     </div>
+</div>
+</div>
+</div>
+<!-- Restaurant Card 3 -->
+<div class="bg-white dark:bg-slate-900 rounded-2xl shadow-md overflow-hidden flex flex-col group cursor-pointer transition-transform hover:scale-[1.01]">
+<div class="relative h-40 w-full bg-slate-200 dark:bg-slate-800">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Crispy fried chicken bucket" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDaScu8qU15IN5aECLxt01iVgk2BuMAgUpHGEkFQ_zYGO6oJ7lbOcJ29y5xnrAWyg18T6ZoJBnzwqunhPa4tgTsqBSEcH1OnLlc8IWrzumsN8jzr8YEe9kZ7cILH96KcQ-Eo2gPVkM9FS5dd0mmbtcepi1DP49JzntbOLDOrCLiL56x5WH3_HM4Bt7CRvdZBvflucMP_taQ3GVKpbLa_TBpq8D6ehpGyJuGlLbT_VQ4ZHCKTSDQT6-49PACz-GjhHFY8BoJrks8_uV7');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<!-- Banner -->
+<div class="absolute bottom-3 left-3 bg-primary text-white text-xs font-bold px-3 py-1.5 rounded-lg flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">schedule</span> Delivery: 1:00 PM – 2:30 PM
+                </div>
+<!-- Favorite -->
+<div class="absolute top-3 right-3 bg-white/90 dark:bg-black/50 p-1.5 rounded-full backdrop-blur-sm text-slate-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<h3 class="text-xl font-bold">KFC</h3>
+<div class="flex items-center gap-1 bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 px-2 py-0.5 rounded-md text-sm font-bold">
+<span>4.3</span>
+<span class="material-symbols-outlined text-[14px] fill-current">star</span>
+</div>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">American, Fast Food, Snacks • ₹₹₹</p>
+<div class="flex items-center gap-4 mt-2 text-xs text-slate-500 dark:text-slate-400">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">location_on</span> 5.1 km
+                     </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">local_shipping</span> ₹60
+                     </div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 w-full bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-4 pb-6 pt-3 z-50 rounded-t-2xl shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
+<div class="flex justify-around items-center">
+<a class="flex flex-col items-center gap-1 text-primary w-16" href="#">
+<span class="material-symbols-outlined text-2xl font-bold" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[10px] font-bold">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors w-16" href="#">
+<span class="material-symbols-outlined text-2xl">search</span>
+<span class="text-[10px] font-medium">Explore</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors w-16" href="#">
+<div class="relative">
+<span class="material-symbols-outlined text-2xl">receipt_long</span>
+<span class="absolute -top-1 -right-1 flex h-3 w-3 items-center justify-center rounded-full bg-primary text-[8px] font-bold text-white">2</span>
+</div>
+<span class="text-[10px] font-medium">Orders</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors w-16" href="#">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</div>
+</div>
+</body></html>

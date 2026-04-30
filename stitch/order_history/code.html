@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Order History - Delivery App</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ff6a00",
+              "background-light": "#f8f7f5",
+              "background-dark": "#23170f",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display font-display antialiased">
+<div class="relative mx-auto flex h-auto min-h-screen w-full max-w-md flex-col bg-white dark:bg-background-dark group/design-root overflow-x-hidden shadow-sm">
+<!-- Header -->
+<div class="flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-primary/10 dark:border-primary/5">
+<button aria-label="Go back" class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center justify-center hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Order History</h2>
+</div>
+<!-- Search Bar -->
+<div class="px-4 py-3 bg-white dark:bg-background-dark">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full bg-primary/5 dark:bg-primary/10 border border-primary/10 dark:border-primary/20 focus-within:border-primary transition-colors">
+<div class="text-slate-500 dark:text-slate-400 flex items-center justify-center pl-4 pr-2">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-xl text-slate-900 dark:text-slate-100 bg-transparent border-none focus:ring-0 placeholder:text-slate-500 dark:placeholder:text-slate-400 px-2 text-base font-normal leading-normal" placeholder="Search past orders" value=""/>
+</div>
+</label>
+</div>
+<!-- Filter/Tabs -->
+<div class="px-4 pb-3 flex gap-2 overflow-x-auto no-scrollbar bg-white dark:bg-background-dark">
+<button class="px-4 py-1.5 rounded-full bg-primary text-white text-sm font-medium whitespace-nowrap">All Orders</button>
+<button class="px-4 py-1.5 rounded-full bg-primary/10 dark:bg-primary/5 text-slate-700 dark:text-slate-300 text-sm font-medium whitespace-nowrap border border-primary/20 dark:border-primary/10">Completed</button>
+<button class="px-4 py-1.5 rounded-full bg-primary/10 dark:bg-primary/5 text-slate-700 dark:text-slate-300 text-sm font-medium whitespace-nowrap border border-primary/20 dark:border-primary/10">Cancelled</button>
+</div>
+<!-- Orders List -->
+<div class="flex-1 overflow-y-auto pb-24 space-y-2 bg-background-light dark:bg-background-dark/50 p-2">
+<!-- Order Card 1 -->
+<div class="bg-white dark:bg-[#2a1d13] rounded-2xl shadow-sm border border-primary/5 p-4 flex flex-col gap-4">
+<div class="flex items-start gap-4 justify-between">
+<div class="flex items-start gap-3">
+<div class="bg-primary/10 dark:bg-primary/20 rounded-xl size-14 flex items-center justify-center overflow-hidden shrink-0">
+<img alt="Restaurant logo" class="w-full h-full object-cover" data-alt="KFC restaurant logo graphic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBozc0MmAXpaDlN-XJmQK3zK24v1yzgqVm3Tx8eWPUxlvUz1Z38BIv8KIX9DVfTQeo8sHSZdD5eSyiTzBUP0JP_Tvgzvt_XK_zOAsP2iOLzEE-R6YmUDCfUJAmC2RFDE5hcA3h_vr3zfyutiA7hqAhhUZ2cGwRj4eR5dK4m8LAu6Jls3UIk8I0yNqp3d4T9fQ96k7C8Qkr4aXV2zp97ZrdKGRZ1G4cU5WzOl4Uwgk4bWTvYkqlFMM3n8Jfrn6QwAhKhSDr5dIp3q2Zp"/>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight">KFC - Providence Mall</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-1">1x Zinger Burger Combo, 1x Fries</p>
+<div class="flex items-center gap-1 mt-2 text-green-600 dark:text-green-400">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span class="text-xs font-medium">Delivered • Oct 15, 2023, 1:30 PM</span>
+</div>
+</div>
+</div>
+<div class="shrink-0 text-right">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold">₹340</p>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 flex cursor-pointer items-center justify-center rounded-xl h-10 px-4 bg-primary/10 dark:bg-primary/5 text-slate-700 dark:text-slate-300 text-sm font-semibold border border-primary/20 dark:border-primary/10 hover:bg-primary/20 transition-colors">
+                        View Details
+                    </button>
+<button class="flex-1 flex cursor-pointer items-center justify-center rounded-xl h-10 px-4 bg-primary text-white text-sm font-semibold hover:bg-primary/90 transition-colors shadow-sm shadow-primary/30">
+                        Reorder
+                    </button>
+</div>
+</div>
+<!-- Order Card 2 -->
+<div class="bg-white dark:bg-[#2a1d13] rounded-2xl shadow-sm border border-primary/5 p-4 flex flex-col gap-4">
+<div class="flex items-start gap-4 justify-between">
+<div class="flex items-start gap-3">
+<div class="bg-primary/10 dark:bg-primary/20 rounded-xl size-14 flex items-center justify-center overflow-hidden shrink-0">
+<img alt="Restaurant logo" class="w-full h-full object-cover" data-alt="Domino's pizza logo graphic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWto-Fcg3WSsKub1PAvmMnjIijyY7QVN4y1Q84EcJqCRGrmtvfFc-fmejbVQiyfr8beifkFwHQ8VyRI4b3e_GRgYOD3xju-1_GWmilO9QfJCJDRV2PBihkRlmHWamuX7Ra0OlwCKJGLd4k_U9XSihNLAO5EmWwgDyYDkuIs-WLMetriyLdTtzjQImrdi-lQSTkmNMny2FyXtSxelyBN8EZaD0wUfP82FYfn1ZmpKYXhlloGkqiKXasggeluf9XNpNyWzR_MQgfVH4Y"/>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight">Domino's Pizza</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-1">1x Farmhouse Medium, 1x Garlic Bread</p>
+<div class="flex items-center gap-1 mt-2 text-green-600 dark:text-green-400">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span class="text-xs font-medium">Delivered • Oct 12, 2023, 8:15 PM</span>
+</div>
+</div>
+</div>
+<div class="shrink-0 text-right">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold">₹580</p>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 flex cursor-pointer items-center justify-center rounded-xl h-10 px-4 bg-primary/10 dark:bg-primary/5 text-slate-700 dark:text-slate-300 text-sm font-semibold border border-primary/20 dark:border-primary/10 hover:bg-primary/20 transition-colors">
+                        View Details
+                    </button>
+<button class="flex-1 flex cursor-pointer items-center justify-center rounded-xl h-10 px-4 bg-primary text-white text-sm font-semibold hover:bg-primary/90 transition-colors shadow-sm shadow-primary/30">
+                        Reorder
+                    </button>
+</div>
+</div>
+<!-- Order Card 3 (Cancelled) -->
+<div class="bg-white dark:bg-[#2a1d13] rounded-2xl shadow-sm border border-primary/5 p-4 flex flex-col gap-4 opacity-80">
+<div class="flex items-start gap-4 justify-between">
+<div class="flex items-start gap-3">
+<div class="bg-primary/10 dark:bg-primary/20 rounded-xl size-14 flex items-center justify-center overflow-hidden shrink-0 grayscale">
+<img alt="Restaurant logo" class="w-full h-full object-cover" data-alt="A2B restaurant logo graphic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkVhyA6FIFrZFgDVWkCWMUGUoRo2Nud5UQyZ1UhGbXtLFyozBMyDp3WF_Ffs3tzBzony5gJpxAupXqPcySlUtMweNyGnIDwbx7R9sqMEm4itcN5CAeO1GUGGlP4K4KVL5W-cfY9aouA4Cakp9jizjY5EsyP6xuBxKrBOKUitiv_xyA3ogJUZFnnD1VeiDFqF6rzgXAOz0hkVisKWCmUMrdQgg_bWYAK5lOUgcRDBbbdgTDvf7TBJ7CMd6VxRIGxfUFooWXLSBy3QR7"/>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight">A2B - Adyar Ananda Bhavan</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-1">2x Mini Tiffin, 1x Filter Coffee</p>
+<div class="flex items-center gap-1 mt-2 text-red-500 dark:text-red-400">
+<span class="material-symbols-outlined text-[16px]">cancel</span>
+<span class="text-xs font-medium">Cancelled • Oct 10, 2023, 9:00 AM</span>
+</div>
+</div>
+</div>
+<div class="shrink-0 text-right">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold">₹220</p>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 flex cursor-pointer items-center justify-center rounded-xl h-10 px-4 bg-primary/10 dark:bg-primary/5 text-slate-700 dark:text-slate-300 text-sm font-semibold border border-primary/20 dark:border-primary/10 hover:bg-primary/20 transition-colors">
+                        View Details
+                    </button>
+<button class="flex-1 flex cursor-pointer items-center justify-center rounded-xl h-10 px-4 bg-primary/10 dark:bg-primary/5 text-slate-700 dark:text-slate-300 text-sm font-semibold border border-primary/20 dark:border-primary/10 hover:bg-primary/20 transition-colors">
+                        Help
+                    </button>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation -->
+<div class="fixed bottom-0 w-full max-w-md bg-white dark:bg-background-dark border-t border-primary/10 dark:border-primary/5 px-2 pb-safe pt-2 z-50 rounded-t-2xl shadow-[0_-4px_15px_-3px_rgba(0,0,0,0.05)]">
+<div class="flex gap-1 mb-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors py-2" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium tracking-wide">Home</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors py-2" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="text-[10px] font-medium tracking-wide">Search</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary dark:text-primary py-2" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+<span class="text-[10px] font-semibold tracking-wide">Orders</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors py-2" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium tracking-wide">Profile</span>
+</a>
+</div>
+<!-- iOS home indicator spacing -->
+<div class="h-5"></div>
+</div>
+</div>
+</body></html>
