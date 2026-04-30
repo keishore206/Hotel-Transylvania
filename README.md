@@ -1,5 +1,5 @@
-# Hotel Transylvania Food Delivery
-
+# Hotel Transylvania Food Delivery APP -CLAUDE
+ 
 This repository contains the source code for a multi-platform food delivery application, including:
 
 - **urban_feast**: The main Flutter app for food ordering, user profiles, order tracking, and more.
